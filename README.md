@@ -282,3 +282,6 @@ JSON с описанием сервиса и эндпоинтов.
 ## Онлайн-деплой
 
 Сервис задеплоен на [Amvera](https://cloud.amvera.ru/) и работает онлайн - https://hw3-karanovvasiliy.amvera.io/
+
+
+# ...
